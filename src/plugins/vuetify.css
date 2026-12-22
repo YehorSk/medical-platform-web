@@ -1,0 +1,21 @@
+:root {
+  --v-font-body: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --v-font-heading: var(--v-font-body);
+}
+
+.v-application {
+  font-family: var(--v-font-body);
+}
+
+.v-btn {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+/* In a Vuetify layer so spacing classes such as mb-6 still win */
+@layer vuetify-core {
+  h1,
+  p {
+    margin: 0;
+  }
+}

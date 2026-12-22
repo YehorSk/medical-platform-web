@@ -1,0 +1,103 @@
+{
+  "app": { "name": "MedConnect", "subtitle": "Admin panel" },
+  "layout": {
+    "toggleMenu": "Show or hide menu",
+    "changeLanguage": "Change language",
+    "demo": "Demo data"
+  },
+  "menu": {
+    "dashboard": "Dashboard",
+    "doctors": "Doctors",
+    "specializations": "Specializations",
+    "logout": "Log out"
+  },
+  "common": {
+    "actions": "Actions",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Enter a valid email address"
+  },
+  "login": {
+    "title": "Log in",
+    "subtitle": "For platform administrators only",
+    "email": "Email",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submit": "Log in",
+    "demo": "Preview only: login is not connected yet. Don't enter a real password."
+  },
+  "otp": {
+    "title": "Enter the code",
+    "subtitle": "We sent a 6-digit code to {email}. It is valid for 10 minutes.",
+    "label": "6-digit code",
+    "submit": "Verify",
+    "back": "Back",
+    "resend": "Send a new code",
+    "resendIn": "New code in {seconds} s",
+    "resent": "A new code has been sent",
+    "demo": "Preview only: no email is sent. Any 6 digits work, except 000000, which shows an error."
+  },
+  "dashboard": {
+    "subtitle": "Overview of the platform",
+    "notApproved": "Doctors not approved",
+    "approved": "Approved doctors",
+    "waiting": "Doctors waiting for approval",
+    "nothingWaiting": "No doctors are waiting for approval."
+  },
+  "doctors": {
+    "subtitle": "Review doctors and manage their approval",
+    "search": "Search by name, email or license number",
+    "name": "Name",
+    "specialization": "Specialization",
+    "noSpecialization": "No specialization",
+    "license": "License number",
+    "statusLabel": "Status",
+    "email": "Email",
+    "phone": "Phone",
+    "workplace": "Workplace",
+    "registered": "Registered",
+    "details": "Details",
+    "approve": "Approve",
+    "revoke": "Revoke approval",
+    "approveTitle": "Approve doctor?",
+    "approveText": "{name} will be able to log in and work with patients.",
+    "revokeTitle": "Revoke approval?",
+    "revokeText": "{name} will no longer be able to log in.",
+    "status": { "approved": "Approved", "notApproved": "Not approved" },
+    "messages": { "approved": "Doctor approved", "revoked": "Approval revoked" }
+  },
+  "specializations": {
+    "subtitle": "Specializations that doctors can choose from",
+    "search": "Search specializations",
+    "name": "Name",
+    "add": "Add specialization",
+    "edit": "Edit specialization",
+    "deleteTitle": "Delete specialization?",
+    "deleteText": "“{name}” will be permanently deleted.",
+    "messages": {
+      "created": "Specialization added",
+      "updated": "Specialization updated",
+      "deleted": "Specialization deleted"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page doesn't exist or has been moved.",
+    "back": "Back to dashboard"
+  },
+  "errors": {
+    "unknown": "Something went wrong. Please try again.",
+    "INVALID_LOGIN_CODE": "The code is invalid or has expired.",
+    "DOCTOR_NOT_EXIST": "This doctor no longer exists.",
+    "SPECIALIZATION_NOT_FOUND": "This specialization no longer exists.",
+    "SPECIALIZATION_EXISTS": "A specialization with this name already exists.",
+    "SPECIALIZATION_IN_USE": "This specialization can't be deleted because doctors are using it."
+  }
+}

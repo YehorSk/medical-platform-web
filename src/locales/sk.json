@@ -1,0 +1,103 @@
+{
+  "app": { "name": "MedConnect", "subtitle": "Administrácia" },
+  "layout": {
+    "toggleMenu": "Zobraziť alebo skryť menu",
+    "changeLanguage": "Zmeniť jazyk",
+    "demo": "Ukážkové dáta"
+  },
+  "menu": {
+    "dashboard": "Prehľad",
+    "doctors": "Lekári",
+    "specializations": "Špecializácie",
+    "logout": "Odhlásiť sa"
+  },
+  "common": {
+    "actions": "Akcie",
+    "cancel": "Zrušiť",
+    "close": "Zavrieť",
+    "delete": "Odstrániť",
+    "edit": "Upraviť",
+    "save": "Uložiť"
+  },
+  "validation": {
+    "required": "Toto pole je povinné",
+    "email": "Zadajte platnú e-mailovú adresu"
+  },
+  "login": {
+    "title": "Prihlásenie",
+    "subtitle": "Len pre administrátorov platformy",
+    "email": "E-mail",
+    "password": "Heslo",
+    "showPassword": "Zobraziť heslo",
+    "hidePassword": "Skryť heslo",
+    "submit": "Prihlásiť sa",
+    "demo": "Iba ukážka: prihlásenie ešte nie je prepojené. Nezadávajte skutočné heslo."
+  },
+  "otp": {
+    "title": "Zadajte kód",
+    "subtitle": "Na adresu {email} sme poslali 6-miestny kód. Platí 10 minút.",
+    "label": "6-miestny kód",
+    "submit": "Overiť",
+    "back": "Späť",
+    "resend": "Poslať nový kód",
+    "resendIn": "Nový kód o {seconds} s",
+    "resent": "Nový kód bol odoslaný",
+    "demo": "Iba ukážka: žiadny e-mail sa neposiela. Funguje akýchkoľvek 6 číslic okrem 000000, ktoré zobrazia chybu."
+  },
+  "dashboard": {
+    "subtitle": "Základný prehľad platformy",
+    "notApproved": "Neschválení lekári",
+    "approved": "Schválení lekári",
+    "waiting": "Lekári čakajúci na schválenie",
+    "nothingWaiting": "Na schválenie nečakajú žiadni lekári."
+  },
+  "doctors": {
+    "subtitle": "Prehľad lekárov a správa ich schválenia",
+    "search": "Hľadať podľa mena, e-mailu alebo čísla licencie",
+    "name": "Meno",
+    "specialization": "Špecializácia",
+    "noSpecialization": "Bez špecializácie",
+    "license": "Číslo licencie",
+    "statusLabel": "Stav",
+    "email": "E-mail",
+    "phone": "Telefón",
+    "workplace": "Pracovisko",
+    "registered": "Dátum registrácie",
+    "details": "Podrobnosti",
+    "approve": "Schváliť",
+    "revoke": "Zrušiť schválenie",
+    "approveTitle": "Schváliť lekára?",
+    "approveText": "{name} sa bude môcť prihlásiť a pracovať s pacientmi.",
+    "revokeTitle": "Zrušiť schválenie?",
+    "revokeText": "{name} sa už nebude môcť prihlásiť.",
+    "status": { "approved": "Schválený", "notApproved": "Neschválený" },
+    "messages": { "approved": "Lekár bol schválený", "revoked": "Schválenie bolo zrušené" }
+  },
+  "specializations": {
+    "subtitle": "Špecializácie, z ktorých si lekári môžu vybrať",
+    "search": "Hľadať špecializáciu",
+    "name": "Názov",
+    "add": "Pridať špecializáciu",
+    "edit": "Upraviť špecializáciu",
+    "deleteTitle": "Odstrániť špecializáciu?",
+    "deleteText": "„{name}“ bude natrvalo odstránená.",
+    "messages": {
+      "created": "Špecializácia bola pridaná",
+      "updated": "Špecializácia bola upravená",
+      "deleted": "Špecializácia bola odstránená"
+    }
+  },
+  "notFound": {
+    "title": "Stránka sa nenašla",
+    "text": "Stránka neexistuje alebo bola presunutá.",
+    "back": "Späť na prehľad"
+  },
+  "errors": {
+    "unknown": "Niečo sa pokazilo. Skúste to znova.",
+    "INVALID_LOGIN_CODE": "Kód je neplatný alebo jeho platnosť vypršala.",
+    "DOCTOR_NOT_EXIST": "Tento lekár už neexistuje.",
+    "SPECIALIZATION_NOT_FOUND": "Táto špecializácia už neexistuje.",
+    "SPECIALIZATION_EXISTS": "Špecializácia s týmto názvom už existuje.",
+    "SPECIALIZATION_IN_USE": "Špecializáciu nemožno odstrániť, pretože ju používajú lekári."
+  }
+}
